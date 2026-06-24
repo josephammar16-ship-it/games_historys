@@ -1,0 +1,77 @@
+/* Page */
+body {
+    background: linear-gradient(135deg, #121212, #1e1e1e);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main Title */
+h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px rgba(0, 136, 255, 0.7);
+}
+
+/* Subtitle */
+h3 {
+    color: #cccccc;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+/* Section Titles */
+h2 {
+    margin-top: 50px;
+    font-size: 2rem;
+    color: #4da6ff;
+}
+
+/* Images */
+img {
+    max-width: 90%;
+    border-radius: 15px;
+    margin: 15px auto;
+    display: block;
+    box-shadow: 0 0 20px rgba(0, 136, 255, 0.3);
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* Buttons / Links */
+a {
+    display: inline-block;
+    margin: 15px 0 30px;
+    padding: 12px 24px;
+    background: #0088ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #0066cc;
+    transform: translateY(-3px);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    h3 {
+        font-size: 1rem;
+    }
+}
