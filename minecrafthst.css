@@ -1,0 +1,47 @@
+/* General page style */
+body {
+    margin: 0;
+    padding: 40px;
+    background: linear-gradient(135deg, #1b1b1b, #2e2e2e);
+    color: #e6e6e6;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+}
+
+/* Make text easier to read */
+body {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 18px;
+}
+
+/* Add a subtle card effect */
+body {
+    background-color: #111;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+    border-radius: 12px;
+}
+
+/* Improve paragraph spacing */
+p {
+    margin-bottom: 16px;
+}
+
+/* Optional heading style (if you add h1 later) */
+h1,
+h2,
+h3 {
+    color: #7CFC00;
+    text-shadow: 0 0 10px rgba(124, 252, 0, 0.4);
+}
+
+/* Links styling (for Wikipedia etc.) */
+a {
+    color: #4fc3f7;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
